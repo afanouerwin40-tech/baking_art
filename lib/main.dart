@@ -1,7 +1,10 @@
 // Corps de l'application
-// Initialisation de Firebase
+// Initialisation de Firebase et démarrage de Baking_art.
 import 'package:material_ui/material_ui.dart';
 import 'package:firebase_core/firebase_core.dart';
+
+import 'core/routing/main_shell.dart';
+import 'core/theme/app_theme.dart';
 import 'firebase_options.dart';
 
 Future<void> main() async {
@@ -20,14 +23,9 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Baking_art',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.brown),
-      ),
-      home: const Scaffold(
-        body: Center(
-          child: Text('Baking_art - Firebase initialisé !'),
-        ),
-      ),
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme.light(),
+      home: const MainShell(),
     );
   }
 }
