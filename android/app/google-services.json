@@ -1,26 +1,36 @@
 {
   "project_info": {
-    "project_number": "744135870757",
-    "project_id": "baking-art",
-    "storage_bucket": "baking-art.firebasestorage.app"
+    "project_number": "708218973575",
+    "project_id": "baking-art-1504a",
+    "storage_bucket": "baking-art-1504a.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:744135870757:android:da5ed6a5bebeb050ea32cc",
+        "mobilesdk_app_id": "1:708218973575:android:a910abd91da12540e47722",
         "android_client_info": {
           "package_name": "com.afanouerwin.baking_art"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "708218973575-5fs19ppgoi8pprh9avqfdtknvechng19.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyA6xwoeBHydMJ_NPdJQs1Ug4m1AAy6qKfM"
+          "current_key": "AIzaSyDu7oVA5w5sqFOzSELDRAVEhrURugmrEgQ"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "708218973575-5fs19ppgoi8pprh9avqfdtknvechng19.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
